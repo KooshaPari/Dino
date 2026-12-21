@@ -66,7 +66,7 @@ jobs:
           retention-days: 14
 
       - name: Publish test report
-        uses: dorny/test-reporter@a53e41438c2381e621dc719a47a57180e30c7075
+        uses: dorny/test-reporter@a43b3a5f7366b97d083190328d2c652e1a8b6aa2
         if: always()
         with:
           name: UI Automation Tests
